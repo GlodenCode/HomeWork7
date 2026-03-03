@@ -1,0 +1,165 @@
+/* ================================
+   HW6 – Bootstrap Custom Styling
+   Austin Squier Portfolio
+================================== */
+
+/* ================================
+   Typography (Step 4)
+================================== */
+
+.header-font {
+  font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.body-font {
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background-color: #f8f9fa;
+  scroll-behavior: smooth;
+}
+
+/* ================================
+   Section Offset (Sticky Navbar Fix)
+================================== */
+
+.section-offset {
+  scroll-margin-top: 120px;
+}
+
+/* ================================
+   Header Enhancements
+================================== */
+
+header h1 {
+  letter-spacing: 0.5px;
+}
+
+header .lead {
+  font-weight: 400;
+}
+
+/* ================================
+   Card Styling (Step 2 + Step 5)
+================================== */
+
+.card {
+  border-radius: 16px;
+}
+
+.hover-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hover-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 1.2rem 2rem rgba(0, 0, 0, 0.12);
+}
+
+/* Improve text readability inside cards */
+.card p {
+  line-height: 1.6;
+}
+
+/* Remove excessive list spacing */
+.card ul {
+  padding-left: 1.1rem;
+  margin-bottom: 0;
+}
+
+/* ================================
+   Navbar Styling (Step 1 + Step 5)
+================================== */
+
+.navbar .nav-link {
+  font-weight: 500;
+  border-radius: 999px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.navbar .nav-link:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-1px);
+}
+
+/* Scrollspy active link */
+.navbar .nav-link.active {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Resume button pop */
+.hover-pop {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hover-pop:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.8rem 1.4rem rgba(0, 0, 0, 0.2);
+}
+
+/* ================================
+   Project Image Hover
+================================== */
+
+.hover-img {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+  border-radius: 12px;
+}
+
+.hover-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.18);
+  opacity: 0.98;
+}
+
+/* ================================
+   Table Enhancements (Step 2)
+================================== */
+
+.table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+
+/* ================================
+   Footer Styling (Step 3 Gradient)
+================================== */
+
+footer {
+  font-size: 0.9rem;
+}
+
+footer small {
+  letter-spacing: 0.5px;
+}
+
+/* ================================
+   Accessibility Improvements
+================================== */
+
+a:focus,
+button:focus,
+.navbar-toggler:focus {
+  outline: none;
+  box-shadow: 0 0 0 0.25rem rgba(255, 193, 7, 0.4);
+}
+
+/* ================================
+   Responsive Polish
+================================== */
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  header .lead {
+    font-size: 1rem;
+  }
+}

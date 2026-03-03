@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Austin Squier Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-smooth-scroll="true" tabindex="0">
+
+  <!-- HEADER -->
+  <header class="bg-dark bg-gradient text-white py-4 sticky-top shadow-sm">
+    <div class="container">
+      <div class="row align-items-center g-3">
+        <div class="col-12 col-lg-6">
+          <h1 class="display-6 mb-0 header-font">Austin Squier</h1>
+          <p class="lead mb-0 body-font opacity-75">Computer Science Student</p>
+        </div>
+
+        <div class="col-12 col-lg-6">
+          <nav class="navbar navbar-expand-lg navbar-dark p-0" id="mainNavbar">
+            <div class="container-fluid p-0">
+
+              <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navLinks"
+              >
+                <span class="navbar-toggler-icon"></span>
+              </button>
+
+              <div class="collapse navbar-collapse" id="navLinks">
+                <ul class="navbar-nav ms-lg-auto gap-lg-2">
+
+                  <li class="nav-item">
+                    <a class="nav-link px-3 rounded-pill hover-pop" href="#summary">Summary</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link px-3 rounded-pill hover-pop" href="#skills">Skills</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link px-3 rounded-pill hover-pop" href="#projects">Projects</a>
+                  </li>
+
+                  <li class="nav-item mt-2 mt-lg-0">
+                    <a
+                      id="downloadResumeBtn"
+                      class="btn btn-warning fw-semibold rounded-pill hover-pop"
+                      href="https://docs.google.com/document/d/151b9jJ31yyif55YB40cF_LvkwjPYBwRMTOG4fNrkbXE/export?format=pdf"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      Download Resume (PDF)
+                    </a>
+                  </li>
+
+                </ul>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="container my-4 body-font">
+
+    <!-- SUMMARY -->
+    <section id="summary" class="section-offset">
+      <div class="row">
+        <div class="col-12">
+          <div class="card shadow-sm hover-card border-0">
+            <div class="card-body">
+              <h2 class="h4 mb-3">About Me</h2>
+              <p>
+                Hello! My name is Austin Squier, and I am a computer science student studying
+                at Northern Arizona University. I currently work at W.L. Gore and aspire to
+                work in IT or Data Analytics.
+              </p>
+
+              <!-- Greeting inserted by JavaScript -->
+              <p id="greetingText" class="mt-3 fw-semibold"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section-offset mt-4">
+      <div class="row mb-2">
+        <div class="col-12">
+          <h2 class="h4 mb-0">Skills</h2>
+        </div>
+      </div>
+
+      <div class="row g-3 mt-1">
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm hover-card border-0">
+            <div class="card-body">
+              <h3 class="h6 text-uppercase text-secondary mb-2">Programming</h3>
+              <ul>
+                <li>Python</li>
+                <li>Java</li>
+                <li>C</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm hover-card border-0">
+            <div class="card-body">
+              <h3 class="h6 text-uppercase text-secondary mb-2">Web Dev</h3>
+              <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section-offset mt-4">
+      <div class="row mb-2">
+        <div class="col-12">
+          <h2 class="h4 mb-0">Projects</h2>
+        </div>
+      </div>
+
+      <div class="row g-3 mt-1">
+
+        <!-- Main Project -->
+        <div class="col-12 col-lg-8">
+          <div class="card shadow-sm hover-card border-0">
+            <div class="card-body">
+              <h3 class="h5">Manufacturing Log Analyzer</h3>
+              <p>A CLI tool that analyzes Linux log files and generates CSV reports.</p>
+
+              <!-- IMAGES -->
+              <div class="row g-2 mt-2">
+                <div class="col-6">
+                  <img
+                    class="img-fluid rounded shadow-sm hover-img"
+                    src="log_output.png"
+                    alt="Log output"
+                  >
+                </div>
+                <div class="col-6">
+                  <img
+                    class="img-fluid rounded shadow-sm hover-img"
+                    src="csv_report.png"
+                    alt="CSV report"
+                  >
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Ongoing Project -->
+        <div class="col-12 col-lg-4">
+          <div class="card shadow-sm hover-card border-0">
+            <div class="card-body">
+              <h3 class="h6 text-uppercase text-secondary mb-2">Ongoing Project</h3>
+              <p>
+                <strong>Sample Capstone Website</strong><br>
+                Deadline: <span id="projectDeadlineText">2026-04-15</span><br>
+                Time Remaining: <span id="daysLeftText" class="fw-semibold"></span>
+              </p>
+              <p class="text-secondary">
+                Demonstrates JavaScript date arithmetic.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark bg-gradient text-white py-3">
+    <div class="container text-center">
+      <small>© 2026 Austin Squier</small>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Your JavaScript -->
+  <script src="app.js"></script>
+
+</body>
+</html>
